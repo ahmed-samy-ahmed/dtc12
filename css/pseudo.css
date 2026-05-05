@@ -1,0 +1,81 @@
+/* .main{
+    background-color: green;
+    width: 200px;
+    height: 200px;
+
+}
+
+.main:hover{
+    background-color: blue;
+} */
+
+
+
+/* .user:focus{
+    background-color: red;
+}
+
+.address:hover{
+    background-color: yellow;
+} */
+
+/* 
+input{
+    margin-bottom: 5px;
+}
+.req{
+    color: red;
+}
+
+
+a{
+    text-decoration: none;
+} */
+
+
+
+/* العناصر اللى حصل عليها تركيز ( اللى ضغطت عليها )  */
+/* input:focus{
+    background-color: green;
+} */
+
+/* العناصر المطلوبة  */
+/* input:required{
+    background-color: rgb(255, 87, 87);
+} */
+
+/* اللينكات اللى انت زرتها */
+/* a:visited{
+    color: red;
+} */
+
+/* اللينكات اللى لسه متفتحتش */
+/* a:link{
+    color: green;
+}
+
+input:invalid{
+    background-color: red;
+    color: aliceblue;
+}
+
+input:valid{
+    background-color: green;
+} */
+
+/* p::first-line{
+    color: red;
+    font-weight: 900;
+    font-style: italic;
+}
+
+p::first-letter{
+    font-size: 30px;
+    font-weight: 900;
+    color: green;
+    background-color: aqua;
+} */
+
+.main:last-child{
+    color: blue;
+}

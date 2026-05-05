@@ -1,0 +1,99 @@
+/* start nav */
+.nav{
+    width: 95%;
+    height: 70px;
+    /* background-color: gainsboro; */
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px ;
+}
+
+.logo{
+    width: 100px;
+    height: 70px;
+}
+
+.nav ul li{
+    display: inline;
+    margin-left: 15px;
+    font-size: 20px;
+}
+
+.nav ul li:hover{
+    color: green;
+}
+
+.meet{
+    padding: 15px;
+    background-color: green;
+    color: aliceblue;
+    text-decoration: none;
+    transition: .3s;
+}
+.meet:hover{
+    background-color: aliceblue;
+    color: green;
+    border: 1px solid green;
+}
+
+/* end nav */
+
+.main{
+    margin-top: 30px;
+    width: 100%;
+    height: 700px;
+    background-image: url(../images/c837a6_135dfe766a0249529808c9960058758b~mv2.avif);
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main h1{
+    font-size: 60px;
+    color: aliceblue;
+    width: 800px;
+}
+
+
+.itms{
+    background-color: green;
+    width: 80%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    left: 130px;
+    bottom: 50px;
+}
+
+.itms h1{
+    color: aliceblue;
+}
+
+.part2{
+    width: 80%;
+    height: 600px;
+    display: flex;
+    position: relative;
+    left: 10%;
+
+}
+
+.part2 div{
+    width: 50%;
+    background-color: antiquewhite;
+}
+.first{
+    padding: 50px;
+}
+.first h1{
+    color: green;
+    text-align: center;
+    font-size: 50px;
+}
+
+.second{
+    background-image: url(../images/ba.avif);
+    background-size: 100% 100%;
+}

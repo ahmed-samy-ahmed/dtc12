@@ -1,0 +1,48 @@
+
+.main{
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+    font-size: 40px;
+}
+
+ul{
+
+}
+
+li{
+    background-color: bisque;
+    display: inline;
+    margin-right: 20px;
+}
+
+@media (max-width:1000px){
+    .main{
+        background-color: green;
+        width: 150px;
+        height: 150px;
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width:600px) {
+    .main{
+        background-color: red;
+        width: 100px;
+        height: 100px;
+        font-size: 20px;
+    }
+    li{
+        display: block;
+        margin-bottom: 20px;
+    }
+}
+
+/*  small mobile              480px 
+    large mobile              767px
+    tablet                    1024px
+    laptop                    1280px
+    large pc                  >1280px 
+
+*/

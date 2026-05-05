@@ -1,0 +1,1 @@
+print("My name is Ahmed Madeh", "Is student = False")

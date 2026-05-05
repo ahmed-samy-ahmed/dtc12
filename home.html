@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="اكبر مركز تدريب فى الدلتا">
+    <meta name="keywords" content="html , course , php , icdl">
+    <meta name="author" content="ahmed">
+    <title> HomePage </title>
+    <!-- اضافة ايقونة للصفحة -->
+    <link rel="icon" href="images/background.jpg">
+    <link rel="stylesheet" href="css/dtc.css">
+
+    <link rel="stylesheet" href="css/animate.css">
+
+
+    <link rel="stylesheet" href="css/all.css">
+
+</head>
+
+<body dir="ltr">
+    <!-- 
+CSS  Cascade Style Sheet 
+internal بتكتب الكود فى نفس الملف html
+inline  بتكتب الكود داخل التاج
+external  بنكتب الكود فى ملف منفصل 
+-->
+
+<i class="fa-solid fa-wallet"></i>
+
+    <table border="1" width="700" height="200" class="wow fadeInDown" data-wow-offset="7" data-wow-duration="6s" 
+                                                                      data-wow-delay="3s" data-wow-iteration="3" >
+        <tr bgcolor="blue">
+            <th> id </th>
+            <th> Name </th>
+            <th> Address </th>
+            <th> Mobile </th>
+            <th> salary </th>
+        </tr>
+        <tr>
+            <td> 1 </td>
+            <td style="color: red;"> Ahmed </td>
+            <td> Mansoura </td>
+            <td> 010000000 </td>
+            <td rowspan="4"> 50505450 </td>
+
+        </tr>
+        <tr>
+            <td class="ytytyt"> 2 </td>
+            <td> amr </td>
+            <td> cairo </td>
+            <td> 01222222 </td>
+        </tr>
+        <tr>
+            <td class="uu"> 3 </td>
+            <td id="user"> mohamed </td>
+            <td> Alex </td>
+            <td> 01333333 </td>
+        </tr>
+        <tr>
+            <td colspan="5"> ghgfhgfh gfh f</td>
+        </tr>
+    </table>
+
+    <form action="index.html" method="post" class="wow slideInDown"> <!--  action تستخدم مع زرار submit -->
+
+        <label> Username </label> <input type="text" placeholder=" input username" name="user"> <br>
+        <label> Email Address </label> <input type="email" placeholder="Email Address" name="add"> <br>
+        <label> Password </label> <input type="password" required>* <br>
+        <label> Age </label> <input type="number" min="21" max="60" step="5"> <br>
+        <label> B-Date </label> <input type="month"> <br>
+        <label> CV </label> <input type="file"> <br>
+        <label> Choose Color </label> <input type="color"> <br>
+        <!-- radiobutton   اختيار واحد فقط -->
+        Gender: <br>
+        <input type="radio" name="ggg" checked id="m"> <label for="m">Male</label>
+        <input type="radio" name="ggg" id="f"> <label for="f">Female</label>
+
+        <br>
+
+        <!-- checkbox  اختيار بديل واحد او اكثر -->
+        Preferred Language: <br>
+        <input type="checkbox" id="ar"> <label for="ar">Arabic</label>
+        <input type="checkbox"> English
+        <input type="checkbox"> French
+        <input type="checkbox"> Germany
+
+        <br>
+
+        <select>
+            <optgroup label="Africa">
+                <option> Egypt </option>
+                <option> Sudan </option>
+                <option> Moroco </option>
+            </optgroup>
+            <optgroup label="Asian">
+                <option> China </option>
+            </optgroup>
+            <optgroup label="Euro">
+                <option> France </option>
+                <option> USA </option>
+                <option> Spain </option>
+                <option> Italy </option>
+            </optgroup>
+
+        </select>
+
+        <input list="faculities">
+
+        <datalist id="faculities">
+            <option> صيدلة </option>
+            <option> هندسة </option>
+            <option> طب </option>
+            <option> تربية </option>
+            <option> حقوق </option>
+            <option> حاسبات </option>
+            <option> تجارة </option>
+        </datalist>
+        <br>
+        <input type="reset" value="حذف"> <!-- مسح بيانات الفورم -->
+        <button type="reset"> delete </button>
+
+        <input type="submit"> <!-- ارسال للبيانات الى صفحة أخرى-->
+        <button type="submit"> Send </button>
+
+        <input type="button" value="Login">
+        <button> Save </button>
+
+
+    </form>
+
+    <table border="1" class="ahmed">
+        <tr>
+            <td> Course </td>
+            <td> Price </td>
+        </tr>
+        <tr>
+            <td> Full Stack </td>
+            <td> 3000 </td>
+        </tr>
+    </table>
+
+
+    <!-- <table>
+        
+<tfoot>
+            <tr>
+                <td>bbbb</td>
+                <td>yyyyy</td>
+                <td>rrrrr</td>
+                <td>pppp</td>
+            </tr>
+        </tfoot>
+        <tbody>
+        <tr>
+            <td> 1 </td>
+            <td> Ahmed </td>
+            <td> Mansoura </td>
+            <td> 010000000 </td>
+        </tr>
+        <tr>
+            <td> 2 </td>
+            <td> amr </td>
+            <td> cairo </td>
+            <td> 01222222 </td>
+        </tr>
+        <tr>
+            <td> 3 </td>
+            <td> mohamed </td>
+            <td> Alex </td>
+            <td> 01333333 </td>
+        </tr>
+        </tbody>
+
+        
+        <thead>
+        <tr>
+            <th> id </th>
+            <th> Name </th>
+            <th> Address </th>
+            <th> Mobile </th>
+        </tr>
+        </thead>
+    </table> -->
+
+
+
+
+
+    <font size="6" color="yellow"> aaaaaaaaaaaaaa </font>
+    <!-- Ordered List <ol> -->
+    <ol type="A" start="4" reversed>
+        <li> <a href="index.html"> HTML </a> </li>
+        <li class="ahmed"> CSS </li>
+        <li> JS </li>
+        <li class="ahmed"> Bootstrap </li>
+    </ol>
+
+    <!-- Unordered List  <ul> -->
+    <ul type="square">
+        <li id="mm"> HTML </li>
+        <li class="itm"> CSS </li>
+        <li> JS </li>
+        <li> Bootstrap </li>
+    </ul>
+
+
+    <ul>
+        <li> <img src="images/content.jpg" width="30" height="30"> </li>
+        <li> <img src="images/content1.jpg" width="30" height="30"> </li>
+        <li> <img src="images/content2.jpg" width="30" height="30"> </li>
+        <li> <img src="images/content.jpg" width="30" height="30"> </li>
+    </ul>
+    <!-- description list  <dl> -->
+
+    <dl>
+        <dt> HTML </dt>
+        <dd> create webpage items</dd>
+
+        <dt> CSS </dt>
+        <dd> Cascade Style Sheet</dd>
+
+        <dt> JS </dt>
+        <dd> slkdf osdihfg oihfogh iofdhg</dd>
+    </dl>
+
+
+    <br>
+    <!-- text hyperlink -->
+    <a href="index.html" target="_blank"> Gooo </a>
+
+    <!-- image hyperlink -->
+    <a href="index.html"> <img src="images/background.jpg" width="50" height="50" title="Another pagge"> </a>
+
+    <br>
+
+    <a href="https://www.google.com/"> Home </a>
+
+    <br>
+    <a href="#head"> Down </a>
+
+    <center>
+        <span id="ttt"> Welcome span </span>
+        <p> Welcome paragraph </p>
+        <div dir="ltr"> Welcome div </div>
+        مركز التدريب الرقمى
+        <br>
+        ahmed <br> samy <br>
+
+        <a href="index.html"> <img src="images/content.jpg" width="100" height="150"> </a>
+
+        <font color="blue" size="7" face="Algerian">
+            <center> Welcome To DTC</center>
+        </font>
+        <br>
+
+        <!-- اضافة صورة -->
+        <img src="images/content1.jpg" class="wow bounceInUp" height="300" width="500" alt="treeeeeees" title="natural">
+
+
+        <!-- اضافة ملف صوت -->
+        <audio src="sounds/audio.mp3" controls loop></audio>
+
+        <audio controls loop muted autoplay>
+            <source src="sounds/audio.mp3">
+            <source src="sounds/audio.wav">
+            <source src="sounds/audio.flac">
+        </audio>
+
+        <!-- اضافة ملف فيديو -->
+        <video src="videos/video1116522694.mp4" class="wow fadeOutRight" controls loop muted autoplay></video>
+
+        <video controls loop muted width="400" poster="images/content.jpg">
+            <source src="videos/video1116522694.mp4">
+            <source src="videos/video1116522694.avi">
+            <source src="videos/video1116522694.flv">
+        </video>
+
+        mansoura university <br>
+        <marquee scrollamount="200" direction="right"> Mansoura </marquee> <!-- marquee  حركة -->
+        <b> mansoura university </b> <br> <!-- Bold   عريض / تقيل-->
+        <strong> mansoura university </strong> <br> <!-- strong   عريض / تقيل-->
+        <i> mansoura university </i> <br> <!-- italic     مائل-->
+        <em> mansoura university </em> <br> <!-- em     مائل-->
+        <u> mansoura university </u> <br> <!-- underline     خط تحت الكلام-->
+        15<sup> O </sup>C <br> <!-- superscript      النص مرتفع عن السطر -->
+        H<sub>2</sub>O <br> <!-- subscript      النص منخفض عن السطر -->
+        <del> mansoura university </del> <br> <!-- em     مائل-->
+        <del>2000</del> 1500 <br />
+
+
+
+        <u>
+            <font color="green" size="7"><b><i> Dgital Training Center </i></b></font>
+        </u>
+
+
+        <!-- headings  -->
+        <h1 id="head"> Mansoura University </h1>
+        <h2> Mansoura University </h2>
+        <h3> Mansoura University </h3>
+        <h4> Mansoura University </h4>
+        <h5> Mansoura University </h5>
+        <h6> Mansoura University </h6>
+
+
+        <font color="green" size="7"><b><u><i><sup> ahmed </sup></i></u></b></font>
+
+        <!-- closed tag   <>  </> 
+        self-closed   <  /> 
+   
+   -->
+
+        <a href="#ttt"> UP </a>
+    </center>
+
+<script src="js/wow.js"></script>
+              <script>
+              new WOW().init();
+              </script>
+
+              <script src="js/all.js"></script>
+</body>
+
+</html>

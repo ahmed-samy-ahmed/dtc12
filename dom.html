@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        .up{
+            background-color: blue;
+            color: yellow;
+            font-size: 25px;
+            padding: 10px;
+            position: fixed;
+            right: 10px;
+            bottom: 15px;
+            display: none;
+
+            }
+
+        .parent{
+            display: flex;
+            flex-wrap: wrap;
+
+        }
+
+        .parent div{
+            width: 45%;
+            padding: 15px;
+        }
+
+        .b , .d {
+            border-left: 1px solid; 
+        }
+        .a , .b {
+            border-bottom: 1px solid;
+        }
+
+
+        .txt{
+            outline: 0px;
+            border: 0px;
+            border-bottom:1px solid ;
+            width: 50%;
+            /* border-bottom: 2px solid ; */
+        }
+
+        .btn{
+            background-color: yellow;
+            width: 200px;
+            height: 25px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="#bottom"> About </a>
+
+
+    <button class="btn" id="start"> Get Started </button>
+
+
+
+    <h1 id="time"></h1>
+    <label> Username * </label> <br>
+    <input type="text" class="txt"> 
+
+    <div class="parent">
+        <div class="a">aaaa</div>
+        <div class="b">bbbb</div>
+        <div class="c">cccc</div>
+        <div class="d">dddd</div>
+    </div>
+
+
+
+    <input type="text" placeholder="Employee Name" id="empName">
+    <input type="text" placeholder="Employee Address" id="empAdd">
+    <input type="text" placeholder="Employee Mobile" id="empMob">
+    <input type="text" placeholder="Employee Salary" id="empSal">
+    <input type="button" value="Add New" onclick="addNew()">
+
+
+    <table border="1">
+        <thead>
+            <th> Employee Name </th>
+            <th> Employee Address </th>
+            <th> Employee Mobile </th>
+            <th> Employee Salary </th>
+        </thead>
+        <tbody id="empData">
+            
+        </tbody>
+    </table>
+
+<button onclick="newItm()"> Add </button>
+
+    <div id="data">
+
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut minus dolores labore fugiat totam unde, exercitationem facilis! Ipsum quia, quibusdam, est velit enim impedit, eius et ad voluptatem odio autem?</p>
+        <img src="images/ba.avif">
+        
+    </div>
+
+
+    <h1 id="bottom"> Welcomme </h1>
+
+
+
+
+
+
+
+    <a href="#####" class="up" id="upBtn"> UP </a>
+
+
+
+
+
+    
+    <script src="js/dom.js"></script>
+</body>
+</html>
